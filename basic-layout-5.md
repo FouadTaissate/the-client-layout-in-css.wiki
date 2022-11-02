@@ -9,6 +9,8 @@ Met deze informatie heb ik een breakdown schets gemaakt.
 ### Bouwen
 Ik heb gewerkt met grid rows en collumns. 
 
+<img width="337" alt="image" src="https://user-images.githubusercontent.com/112860051/199479408-950da58a-5fc7-4219-b0c0-172f86433322.png">
+
 
 ### Integreren
 Ik heb me website live gezet. De live versie van de website kan je hier vinden: https://fouadtaissate.github.io/the-client-layout-in-css/
