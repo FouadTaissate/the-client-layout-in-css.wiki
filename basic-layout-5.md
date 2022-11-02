@@ -3,7 +3,7 @@ Ik heb de opdracht goed doorgenomen. Daarna heb ik via Github de opdracht ge-for
 ik ging eerst kijken hoeveel rijen en kolommen er nodig zouden zijn en heb daarna in de code het zo goed kunnen inrichten.
 
 ### Ontwerp
-Met deze informatie heb ik een breakdown schets gemaakt.
+Sinds basic layout 1 met het schetsen had ik het door hoe grid werkte en heb ik geen schets gemaakt bij deze layout.
 
 
 ### Bouwen
