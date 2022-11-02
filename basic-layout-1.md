@@ -7,7 +7,7 @@ Met deze informatie heb ik een breakdown schets gemaakt.
 
 ![image](https://user-images.githubusercontent.com/112860051/199616630-575f111f-3248-49e7-b620-09790c252bcb.png)
 
-Ik heb hier het plaatje verdeeld in 2 columns en 3 rows.
+Ik heb hier het plaatje verdeeld in 2 columns en 3 rows. Daarna ga ik met behulp van grid dit layout proberen te maken.
 
 ### Bouwen
 Ik heb gewerkt met grid rows en collumns. 
